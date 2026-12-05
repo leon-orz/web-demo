@@ -1,5 +1,5 @@
 import { br, xc, hr, q0, zd, Ki, un, et, nt, z0, w2, ui, P0, Tr, W0, as, wt, js, sc, Zt, hc, pc, Ye, R2, Qe, sh, th, Qt, Gn, ko, hi, ys, zh, on, z2, w0, cr, gc, Eh, ia, Wn, Qr, _n, of, ph, J0, up, Is, Vn, ir, It, zn, k0, wp, ls, zu, k2, hp, yi, Zs, Ae, W, D0, si, gf } from "../core/three.js";
-import { Mn, Pi, Pr, Qi, Wi, en, vf, zc } from "../core/shared.js";
+import { $e, Mn, Pi, Pr, Qi, Wi, en, vf, zc } from "../core/shared.js";
 
 var Vg={};br(Vg,{create:()=>Hg,showcase:()=>sA});var Ug=`
 uniform sampler2D tNoise;

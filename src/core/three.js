@@ -18,6 +18,7 @@ export const op = THREE.AudioListener;
 export const Ki = THREE.BackSide;
 export const Fa = THREE.Bone;
 export const bp = THREE.Box2;
+export const Bp = THREE.Box3;
 export const un = THREE.BoxGeometry;
 export const et = THREE.BufferAttribute;
 export const nt = THREE.BufferGeometry;
